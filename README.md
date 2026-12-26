@@ -1,4 +1,4 @@
-# Omkar Menon — Gym Training PWA
+# MyGymApp — Gym Training PWA
 
 A personal, local-first gym companion that can be installed on Android and iPhone from a browser.
 
